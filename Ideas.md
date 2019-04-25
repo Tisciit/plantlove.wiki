@@ -3,6 +3,9 @@
 * Set custom time for notifications
 * Plant display names (f.e. desk-living-room)
 * Plant groups (when in same container like plant pots on balconies)
+* Provide Database with default cycles for plants by botanic name (water, fertilization)
+* 
+
 
 ### Functionalities per plant
 * Track watering
